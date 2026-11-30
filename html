@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Store | Tecnologia para todos</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="scripts.js" defer></script>
+</head>
+<body>
+    <header class="cabecalho" id="inicio">
+        <div class="container">
+            <div class="topo">
+                <a class="logo" href="#inicio">Tech<span>Store</span></a>
+                <button id="btnTema" class="botao botao-secundario" type="button">Tema claro</button>
+            </div>
+            <p class="subtitulo">Tecnologia que acompanha você.</p>
+            <nav aria-label="Navegação principal">
+                <a href="#produtos">Produtos</a>
+                <a href="#compras">Simulador de compras</a>
+                <a href="#pagamentos">Pagamentos</a>
+                <a href="#planejamento">Planejamento</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="boas-vindas">
+            <div>
+                <p class="etiqueta">SUA LOJA DE TECNOLOGIA</p>
+                <h1>Encontre o próximo item da sua coleção.</h1>
+                <p>Confira nossos produtos e simule sua compra antes de fechar o pedido.</p>
+            </div>
+            <div class="saudacao">
+                <label for="nomeUsuario">Como podemos chamar você?</label>
+                <div class="linha-campo">
+                    <input type="text" id="nomeUsuario" placeholder="Digite seu nome">
+                    <button type="button" id="btnSaudacao" class="botao">Enviar</button>
+                </div>
+                <p id="mensagemSaudacao" class="mensagem" aria-live="polite">Boas compras!</p>
+            </div>
+        </section>
+
+        <div class="layout-principal">
+            <div class="conteudo">
+                <section id="produtos">
+                    <div class="titulo-secao">
+                        <div>
+                            <p class="etiqueta">CATÁLOGO</p>
+                            <h2>Nossos produtos</h2>
+                        </div>
+                        <span class="contador">4 produtos disponíveis</span>
+                    </div>
+
+                    <div class="grade-produtos">
+                        <article class="produto">
+                            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80" alt="Fones de ouvido pretos sobre uma superfície">
+                            <div class="produto-info">
+                                <span class="categoria">Áudio</span>
+                                <h3>Headphone</h3>
+                                <p>Som envolvente e conforto para o dia a dia.</p>
+                                <strong>R$ 150,00</strong>
+                            </div>
+                        </article>
+                        <article class="produto">
+                            <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=800&q=80" alt="Mouse de computador preto">
+                            <div class="produto-info">
+                                <span class="categoria">Acessórios</span>
+                                <h3>Mouse</h3>
+                                <p>Precisão e praticidade para sua rotina.</p>
+                                <strong>R$ 80,00</strong>
+                            </div>
+                        </article>
+                        <article class="produto">
+                            <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=80" alt="Teclado mecânico de computador">
+                            <div class="produto-info">
+                                <span class="categoria">Acessórios</span>
+                                <h3>Teclado</h3>
+                                <p>Digitação confortável para estudar e trabalhar.</p>
+                                <strong>R$ 120,00</strong>
+                            </div>
+                        </article>
+                        <article class="produto">
+                            <img src="https://images.unsplash.com/photo-1587560699334-cc4ff634909a?auto=format&fit=crop&w=800&q=80" alt="Webcam para computador">
+                            <div class="produto-info">
+                                <span class="categoria">Vídeo</span>
+                                <h3>Webcam</h3>
+                                <p>Imagem nítida para reuniões e chamadas.</p>
+                                <strong>R$ 200,00</strong>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <section id="pagamentos" class="secao">
+                    <p class="etiqueta">INFORMAÇÕES</p>
+                    <h2>Formas de pagamento</h2>
+                    <div class="tabela-responsiva">
+                        <table>
+                            <thead>
+                                <tr><th>Forma</th><th>Condição</th><th>Regra</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Pix</td><td>5% de desconto</td><td>Pagamento à vista</td></tr>
+                                <tr><td>Débito</td><td>Sem alteração</td><td>Valor normal</td></tr>
+                                <tr><td>Crédito</td><td>3% de acréscimo</td><td>Consulte parcelamento</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="secao informacoes" id="sobre">
+                    <p class="etiqueta">SOBRE A LOJA</p>
+                    <h2>Tecnologia para todos</h2>
+                    <p>A Tech Store é uma loja fictícia criada para demonstrar uma experiência simples de compra, com produtos, condições de pagamento e ferramentas de planejamento.</p>
+                </section>
+            </div>
+
+            <aside class="painel-lateral">
+                <section id="compras" class="painel">
+                    <p class="etiqueta">SIMULADOR 01</p>
+                    <h2>Calcular compra</h2>
+                    <p class="descricao-painel">Escolha um produto e informe os dados da compra.</p>
+
+                    <label for="produto">Produto</label>
+                    <select id="produto">
+                        <option value="150">Headphone — R$ 150,00</option>
+                        <option value="80">Mouse — R$ 80,00</option>
+                        <option value="120">Teclado — R$ 120,00</option>
+                        <option value="200">Webcam — R$ 200,00</option>
+                    </select>
+
+                    <label for="quantidade">Quantidade</label>
+                    <input type="number" id="quantidade" min="1" step="1" value="1">
+
+                    <label for="cupom">Cupom de desconto ou frete</label>
+                    <input type="text" id="cupom" placeholder="ELY (20% OFF) ou FRETE">
+
+                    <label for="entrega">Tipo de entrega</label>
+                    <select id="entrega">
+                        <option value="normal">Normal</option>
+                        <option value="expressa">Expressa</option>
+                    </select>
+
+                    <label for="pagamento">Forma de pagamento</label>
+                    <select id="pagamento">
+                        <option value="pix">Pix</option>
+                        <option value="debito">Débito</option>
+                        <option value="credito">Crédito</option>
+                    </select>
+
+                    <button type="button" id="btnCalcular" class="botao botao-largo">Calcular compra</button>
+                    <button type="button" id="btnLimparCompra" class="botao botao-secundario botao-largo">Limpar simulador</button>
+                    <div id="resultadoCompra" class="resultado" aria-live="polite">O resultado da sua compra aparecerá aqui.</div>
+                    <div id="parcelas" class="resultado-secundario" aria-live="polite"></div>
+                </section>
+
+                <section id="planejamento" class="painel">
+                    <p class="etiqueta">SIMULADOR 02</p>
+                    <h2>Planeje sua compra</h2>
+                    <p class="descricao-painel">Descubra quantos meses você precisa economizar.</p>
+
+                    <label for="valorMeta">Valor do produto (R$)</label>
+                    <input type="number" id="valorMeta" min="0.01" step="0.01" placeholder="Ex.: 500">
+
+                    <label for="economiaMensal">Economia por mês (R$)</label>
+                    <input type="number" id="economiaMensal" min="0.01" step="0.01" placeholder="Ex.: 150">
+
+                    <button type="button" id="btnPlanejar" class="botao botao-largo">Planejar economia</button>
+                    <button type="button" id="btnLimparPlano" class="botao botao-secundario botao-largo">Limpar planejamento</button>
+                    <div id="resultadoPlano" class="resultado" aria-live="polite">Seu planejamento aparecerá aqui.</div>
+                </section>
+
+                <section class="painel painel-extra">
+                    <p class="etiqueta">PERSONALIZAÇÃO</p>
+                    <h2>Mais informações</h2>
+                    <p id="textoExtra">A Tech Store apresenta produtos fictícios e simulações educativas. Os valores são exemplos para o trabalho acadêmico.</p>
+                    <button type="button" id="btnInformacoes" class="botao botao-secundario botao-largo">Ocultar informações</button>
+                    <button type="button" id="btnLimparTudo" class="botao botao-secundario botao-largo">Limpar todos os campos</button>
+                </section>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container rodape">
+            <div>
+                <a class="logo" href="#inicio">Tech<span>Store</span></a>
+                <p>Tecnologia para todos.</p>
+            </div>
+            <p>Projeto acadêmico de Programação para a Web Front-End.</p>
+            <p>Aluno: Arthur Sousa Martins</p>
+        </div>
+    </footer>
+</body>
+</html>
